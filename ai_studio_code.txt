@@ -1,0 +1,1 @@
+Firebase: Error (auth/admin-restricted-operation).

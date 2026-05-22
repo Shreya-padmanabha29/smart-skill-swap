@@ -1,0 +1,13 @@
+{
+  "name": "Smart Skill Swap System",
+  "description": "A comprehensive DBMS mini-project for skill exchange, featuring smart matching, session tracking, and normalized database management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "Skill Matching",
+    "Session Management",
+    "Database Visualization"
+  ]
+}
